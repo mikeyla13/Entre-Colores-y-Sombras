@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Entre Colores y Sombras - Expresionismo</title>
+    <link rel="stylesheet" href="estilos.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Raleway:wght@400;700&family=Ribeye&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="navbar-left">
+                <a href="index.html"><img src="img/Logo .png" alt="Logo" class="logo"></a>
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="artistas.html">Artistas</a></li>
+                    <li><a href="historia.html">Historia</a></li>
+                    <li><a href="galeriaexpresionista.html">Galería expresionista</a></li>
+                    <li><a href="filosofia.html">Filosofía</a></li>
+                    <li><a href="contacto.html">Contacto</a></li>
+                </ul>
+            </div>
+            <div class="navbar-right">
+                <a href="#" class="search-btn">Buscar</a>
+            </div>
+        </nav>
+    </header>
+    <main style="padding: 50px; text-align: center;">
+        <h1 style="color: #2F7F33;">Hablemos de Arte</h1>
+        <style>
+            .form-row {
+                display: flex;
+                justify-content: space-between;
+                margin-bottom: 15px;
+            }
+            .form-row input {
+                width: 48%;
+            }
+            .form-full {
+                margin-bottom: 15px;
+            }
+            .form-full input, .form-full textarea {
+                width: 100%;
+            }
+            input, textarea {
+                background-color: #1565C0;
+                border: none;
+                padding: 10px;
+                color: white;
+                font-family: 'Raleway', sans-serif;
+            }
+            input::placeholder, textarea::placeholder {
+                color: white;
+                opacity: 0.8;
+            }
+            .submit-btn {
+                background-color: #1565C0;
+                color: white;
+                border: none;
+                padding: 10px 20px;
+                cursor: pointer;
+                font-family: 'Raleway', sans-serif;
+            }
+        </style>
+        <form onsubmit="showAlert(event)">
+            <div class="form-row">
+                <input type="text" placeholder="Nombre...">
+                <input type="text" placeholder="Apellido...">
+            </div>
+            <div class="form-full">
+                <input type="email" placeholder="Mail...">
+            </div>
+            <div class="form-full">
+                <textarea rows="5" placeholder="Mensaje..."></textarea>
+            </div>
+            <button type="submit" class="submit-btn">Enviado</button>
+        </form>
+        <script>
+            function showAlert(event) {
+                event.preventDefault();
+                alert("¡Mensaje enviado con éxito!");
+            }
+        </script>
+        <div class="contact-info" style="margin-top: 50px;">
+            <h2 style="color: #C62828; font-size: 24px; margin-bottom: 20px;">Podes comunicarte con nosotros a través de:</h2>
+            <div class="contact-columns" style="display: flex; justify-content: center;">
+                <div class="contact-column" style="margin: 0 20px; text-align: center;">
+                    <img src="img/Logo mail.png" alt="Email" style="width: 50px; height: 50px;">
+                    <p style="color: #C62828; margin-top: 10px;">coloresysombras@gmail.edu.ar</p>
+                </div>
+                <div class="contact-column" style="margin: 0 20px; text-align: center;">
+                    <img src="img/Logo insta.png" alt="Instagram" style="width: 50px; height: 50px;">
+                    <p style="color: #C62828; margin-top: 10px;">@entrecoloresysombras</p>
+                </div>
+            </div>
+        </div>
+    </main>
+    <footer class="site-footer">
+        <div class="footer-content">
+            <div class="footer-icons">
+                <a href="#"><img src="img/Logo mail.png" alt="Instagram"></a>
+                <a href="#"><img src="img/Logo insta.png" alt="Email"></a>
+            </div>
+            <div class="footer-text">
+                <p>Proyecto Académico © 2025</p>
+                <p>Entre Colores y Sombras</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
